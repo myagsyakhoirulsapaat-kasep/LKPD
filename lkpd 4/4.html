@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//         let PABP = Number(prompt("Masukkan nilai PABP:"));
+//         let DPK = Number(prompt("Masukkan nilai DPK:"));
+//         let MTK = Number(prompt("Masukkan nilai MTK:"));
+//         let ratarata = (PABP + DPK + MTK) / 3;
+//         function grade(ratarata) {
+//             if (ratarata >= 80 && ratarata <= 100) {
+//                 return "A";
+//             } else if (ratarata >= 75 && ratarata <= 79) {
+//                 return "B";
+//             } else if (ratarata >= 65 && ratarata <= 74) {
+//                 return "C";
+//             } else if (ratarata >= 45 && ratarata <= 64) {
+//                 return "D";
+//             } else if (ratarata < 45 && ratarata >= 0) {
+//                 return "E";
+//             } else {
+//                 return "K";
+//             }
+//         } try {
+//     let hasilGrade = grade(ratarata);
+//         alert("Nilai rata-rata: " + ratarata + "\n" + "Grade: " + hasilGrade);  
+        
+// } catch(err) {
+//     alert ("Ada yang salah! " + err.name + " " + err.message);
+// } finally {
+//     alert ("Terimakasih sudah menggunakan layanan kami!");
+// }
+
+//     //no 2
+//     function kodepegawai () {
+//     let kodepegawai = Number(prompt("Masukkan kode pegawai (11 digit):"));
+
+//     let golongan = kodepegawai.toString().substring(0, 1);
+//     let tglLahir = kodepegawai.toString().substring(1, 3);
+//     let blnLahir = kodepegawai.toString().substring(3, 5);
+//     let thnLahir = kodepegawai.toString().substring(5, 9);
+//     let nomorUrut = kodepegawai.toString().substring(9, 11);
+
+//     switch (golongan) {
+//         case "1":
+//             golongan = "I";
+//             break;
+//         case "2":
+//             golongan = "II";
+//             break;
+//         case "3":
+//             golongan = "III";
+//             break;
+//         case "4":
+//             golongan = "IV";
+//             break;
+//         default:
+//             golongan = "Tidak valid";
+//     }
+
+//     switch (blnLahir) {
+//         case "01":
+//             blnLahir = "Januari";
+//             break;
+//         case "02":
+//             blnLahir = "Februari";
+//             break;
+//         case "03":
+//             blnLahir = "Maret";
+//             break;
+//         case "04":
+//             blnLahir = "April";
+//             break;
+//         case "05":
+//             blnLahir = "Mei";
+//             break;
+//         case "06":
+//             blnLahir = "Juni";
+//             break;
+//         case "07":
+//             blnLahir = "Juli";
+//             break;
+//         case "08":
+//             blnLahir = "Agustus";
+//             break;
+//         case "09":
+//             blnLahir = "September";
+//             break;
+//         case "10":
+//             blnLahir = "Oktober";
+//             break;
+//         case "11":
+//             blnLahir = "November";
+//             break;
+//         case "12":
+//             blnLahir = "Desember";
+//             break;
+//         default:
+//             blnLahir = "Tidak valid";
+//     }
+// }
+
+//     alert (`Kode Pegawai: ${kodepegawai}
+// Golongan: ${golongan}
+// Tanggal Lahir: ${tglLahir} ${blnLahir} ${thnLahir}
+// Nomor Urut: ${nomorUrut}`);
+
+//     try {
+//     kodepegawai ();
+// } catch(err) {
+//     alert ("Ada yang salah! " + err.name + " " + err.message);
+// } finally {
+//     alert ("Terimakasih sudah menggunakan layanan kami!");
+// }
+
+
+
+
+function tambahWaktu(jam, menit, detik) {
+
+    let sebelum = jam.toString().padStart(2, "0") + ":" +
+                menit.toString().padStart(2, "0") + ":" +
+                detik.toString().padStart(2, "0");
+
+    detik++;
+
+    if (detik == 60) {
+        detik = 0;
+        menit++;
+    }
+
+    if (menit == 60) {
+        menit = 0;
+        jam++;
+    }
+
+    if (jam == 24) {
+        jam = 0;
+    }
+
+    let sesudah = jam.toString().padStart(2, "0") + ":" +
+                menit.toString().padStart(2, "0") + ":" +
+                detik.toString().padStart(2, "0");
+
+    alert(
+        "Waktu sebelum ditambah 1 detik: " + sebelum +
+        "\nWaktu setelah ditambah 1 detik: " + sesudah
+    );
+}  try {
+let jam = Number(prompt("Masukkan jam (00-23):"));
+let menit = Number(prompt("Masukkan menit (00-59):"));
+let detik = Number(prompt("Masukkan detik (00-59):"));
+
+tambahWaktu(jam, menit, detik);
+} catch(err) {
+    alert ("Ada yang salah! " + err.name + " " + err.message);
+} finally {
+    alert ("Terimakasih sudah menggunakan layanan kami!");
+}
+
+
+
+    </script>
+</body>
+</html>

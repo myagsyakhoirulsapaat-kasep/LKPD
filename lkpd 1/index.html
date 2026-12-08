@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+function cariTerbesar() {
+    let inputA = prompt("Masukkan bilangan pertama: ");
+    let inputB = prompt("Masukkan bilangan kedua: ");
+    let inputC = prompt("Masukkan bilangan ketiga: ");
+
+    if (
+        inputA === null || inputA.trim() === "" || isNaN(inputA) ||
+        inputB === null || inputB.trim() === "" || isNaN(inputB) ||
+        inputC === null || inputC.trim() === "" || isNaN(inputC)
+    ) {
+        throw new Error("Input harus berupa angka!");
+    }
+
+    let a = Number(inputA);
+    let b = Number(inputB);
+    let c = Number(inputC);
+
+    let terbesar;
+
+    if (a >= b && a >= c) {
+        terbesar = a;
+    } else if (b >= a && b >= c) {
+        terbesar = b;
+    } else {
+        terbesar = c;
+    }
+
+    alert("Bilangan terbesar adalah: " + terbesar);
+}
+
+try {
+    cariTerbesar();
+} catch (error) {
+    alert("Error: " + error.message);
+} finally {
+    alert("Program selesai.");
+}
+    </script>
+</body>
+</html>

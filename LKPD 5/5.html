@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //no 1 for
+        function nama () {
+            for (let i = 1; i <= 50; i++) {
+                console.log(`Perulangan ke-${i}`);
+            }
+        }
+        try {
+    nama ();
+} catch(err) {
+    alert ("Ada yang salah! " + err.name + " " + err.message);
+} finally {
+    alert ("Terimakasih sudah menggunakan layanan kami!");
+}
+        
+
+
+        function angka() {
+            let yagsya = 1; //start variabel
+            while (yagsya <= 20) { //stop variabel
+                console.log(`Perulangan ke-${yagsya}`);
+            yagsya++; //ingkrement
+            }
+        }
+         try {
+    angka ();
+} catch(err) {
+    alert ("Ada yang salah! " + err.name + " " + err.message);
+} finally {
+    alert ("Terimakasih sudah menggunakan layanan kami!");
+}
+
+
+        function namac() {
+            let y = 1; //start variabel
+
+            do {
+                console.log(`Perulangan ke-${y}`);
+                y++ //ingkrement
+            } while (y <= 20); //stop variabel
+        }
+        namac();
+
+
+        //no 2 for
+        // function bilangan() {
+        //     for (let i = 1; i <= 50; i++) {
+        //         if (i % 2 === 0) {
+        //             console.log(`${i} adalah bilangan genap`);
+        //         } else {
+        //             console.log(`${i} adalah bilangan ganjil`);
+        //         }
+        //     }
+        // }
+        // bilangan();
+
+        // //while
+        // let angka = 1 
+        //     while (angka <= 50) {
+        //         if (angka % 2 == 0 ) {
+        //             console.log(`${angka} adalah bilangan genap`);
+        //         } else {
+        //             console.log(`${angka} adalah bilangan ganjil`);
+        //         angka++;
+        //         }
+        //     }
+        // angka();
+
+        //do while
+        function nomor () {
+            let angka = 1;
+            do {
+                if (angka % 2 === 0) {
+                    console.log(`${angka} adalah bilangan genap`);
+                } else {
+                    console.log(`${angka} adalah bilangan ganjil`);
+                }
+                angka++;
+            } while (angka <= 50);
+        }
+        nomor();
+
+//         let y = 1;
+
+//         while (y <= 50) {
+//             console.log("Perulangan ke-" + y);
+//             y++;
+//         }
+
+//         let y = 1;
+
+//         while (y <= 50) {
+//             console.log(y);
+//         y = y + 2;
+//         }
+
+    
+//     let y = 1;
+
+//     while (y <= 50) {
+//         if (y % 2 === 0) {
+//             console.log(y + " adalah bilangan genap");
+//         } else {
+//             console.log(y + " adalah bilangan ganjil");
+//         }
+//         y++;
+//     }
+
+//     let i = 1;
+// let total = 0;
+// let terbesar, terkecil;
+
+// while (i <= 20) {
+//     let bilangan = Number(prompt("Masukkan bilangan ke-" + i));
+
+//     if (i == 1) {
+//         terbesar = bilangan;
+//         terkecil = bilangan;
+//     }
+
+//     if (bilangan > terbesar) {
+//         terbesar = bilangan;
+//     }
+
+//     if (bilangan < terkecil) {
+//         terkecil = bilangan;
+//     }
+
+//     total = total + bilangan;
+//     i++;
+// }
+
+// let rataRata = total / 20;
+
+// alert(`"bilangan terbesar: ${terbesar}
+// Bilangan terkecil: ${terkecil}
+// Rata-rata: ${rataRata}`);
+
+// let i = 1;
+
+// while (i <=50) {
+//     console.log("Perulangan ke-" + i);
+//     i++;
+// }
+
+// let y = 1;
+
+// while (y <= 50) {
+//     console.log("bilangan ganjil ke -"+ y);
+//     y = y + 2;
+// }
+
+// let z = 2;
+
+// while (z <=50) {
+//     console.log("bilangan genap ke -"+ z);
+//     z = z + 2;
+// }
+
+// let a = 1;
+
+// while (a <= 50) {
+//     if (a % 2 === 0) {
+//         console.log (a + " adalah bilangan genap");
+//     } else {
+//         console.log (a + " adalah bilangan ganjil");
+//     }
+//     a++;
+// }
+
+// let b = 1;
+// let total = 0;
+// let terbesar, terkecil;
+
+// while (b <=20) {
+//     let bilangan = Number(prompt("Masukkan bilangan ke-" + b));
+
+//     if (b == 1) {
+//         terbesar = bilangan;
+//         terkecil = bilangan;
+//     }
+
+//     if (bilangan > terbesar) {
+//         terbesar = bilangan;
+//     }
+
+//     if (bilangan < terkecil) {
+//         terkecil = bilangan;
+//     }
+
+//     total = total + bilangan;
+//     b++;
+// }
+
+// let rataRata = total / 20;
+
+// alert(`Bilangan terbesar nya adalah: ${terbesar}
+// Bilangan terkecil nya adalah: ${terkecil}
+// Rata-rata nya adalah: ${rataRata}`);
+//     </script>
+// </body>
+// </html>

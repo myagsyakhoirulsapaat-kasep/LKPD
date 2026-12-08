@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <script>
+            //no1
+//     function saklar () {
+// let saklar = prompt("Masukkan saklar (1/0):");
+// if (saklar == 1) {
+//     alert('on')
+// } 
+// else {
+//     alert('off');
+//     }       
+//     }
+//     saklar()
+
+            //no2
+        diskon = nama => {
+    let total = 0
+
+    for (let i = 1; i <= 3; i++){
+        let barang = Number(prompt(`Masukkan harga barang ${i}: `));
+        total += barang
+    }
+
+    let diskon = total * 0.1;
+    if (total > 100000) {
+        let hargaSetelahDiskon = total - diskon;
+        alert(`Total harga setelah diskon 10%: ${hargaSetelahDiskon} ${nama}`);
+    } else {
+        alert (`Total harga : ${total}`)
+    }
+}
+
+diskon("Yagsyaaeee");
+        //no3
+    //     lembur = () => {
+    //         let jam = Number(prompt("Masukan jam lembur"))
+
+    //         if (jam <= 6) {
+    //             alert('Gaji anda 100000')
+    //         } else if (jam == 6) {
+    //             alert('Gaji anda 200000')
+    //         } else {
+    //             alert('gaji anda 300000')
+    //         }
+    //     }
+    // lembur();
+
+    
+    </script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let hari = Number (prompt("masukan hari keberapa?"))
+        switch (hari) {
+            case 1:
+                alert("senin");
+            break;
+
+            case 2:
+                alert("selasa");
+                break;
+
+            case 3:
+                alert("rabu");
+                break;
+
+            case 4:
+                alert("kamis");
+                break;
+
+            case 5:
+                alert("jumat");
+                break;
+
+            case 6:
+                alert("sabtu");
+                break;
+
+            case 7:
+                alert("minggu");
+                break;
+
+            default:
+                alert("hari tidak valid")
+        }
+
+
+    let login = prompt("masukan login anda bisa pake (admin, guru, atau siswa)")
+        switch (login) {
+            case "admin": 
+                alert("masuk dashbord admin")
+                break;
+            
+            case "guru":
+                alert("masuk dashbord guru")
+                break;
+
+            case "siswa":
+                alert("masuk dashbord siswa")
+                break;
+
+            default:
+                alert("role tidak dikenali")
+            }
+
+
+    let jurusan = prompt("jurusan apa? (pplg,tjkt,dkv)")
+        switch (jurusan) {
+            case "pplg":
+                alert("perkembangan perangkat lunak dan gim");
+                break;
+
+            case "tjkt":
+                alert("teknik jaringan komputer dan telekomunikasi");
+                break;
+
+            case "dkv":
+                alert("desain komunikasi visual");
+                break;
+            default:
+                alert("kode salah")
+            }
+
+
+    let tarifparkir = prompt("pake kendaraan apa? (sepeda,motor,mobil)")
+        switch (tarifparkir) {
+            case "sepeda":
+            alert("tarif parkir Rp1.000");
+            break;
+
+            case "motor":
+                alert("tarif parkir Rp2.000");
+                break;
+
+            case "mobil":
+                alert("tarif parkir Rp5.000");
+                break;
+
+            default:
+                alert("kendaraan tidak di kenal");
+        }
+
+    
+    let haridalambulan = Number (prompt("masukan nomor bulan 1-12"))
+        switch (haridalambulan) {
+            case 1:
+            case 3:
+            case 5:
+            case 7:
+            case 8:
+            case 10:
+            case 12:
+                alert("bulan ini memmiliki 31 hari");
+                break;
+            case 4:
+            case 6:
+            case 9:
+            case 11:
+                alert("bulan ini memiliki 30 hari");
+                break;
+            case 2:
+                alert("bulan ini memiliki 29 hari")
+                break;
+
+            default:
+                alert("bulan tidak valid")
+        }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function dapatkansaldo() {
+            return 1000000;
+        }
+        try{
+            alert('sisa saldo rekening anda Rp.' + dapatkansaldo());
+        } catch(err) {
+            alert('ada yang salah \n' + err.name + " " + err.massage)
+        }
+    </script>
+</body>
+</html>

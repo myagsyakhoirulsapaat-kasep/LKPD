@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let nama =prompt("masukkan nama anda")
+        let film
+        let codefilm=Number(prompt ("masukan code film, 1.petualangan galaksi 2.misteri alam 3.pahlawan nusantara 4.dunia fantasi. pilih code 1-4"))
+        let studio=Number(prompt ("mau studio berapa? 1.reguler 2.premium 3.VIP. pilih 1-3"))
+        let harga=0
+        let biayatambahan=0
+        let jumlahtiket=Number(prompt ("jumlah ticket yanng dibeli"))
+        let metode=prompt("masukan metode pembayaran!! bisa pake e-wallet,transfer, dan kredit.")
+        let admin=0
+        let member= prompt("masukan member")
+        let diskon=0
+        let diskontambahan=0
+
+        switch (codefilm) {
+            case 1:
+                film="Petualangan Galaksi"
+                harga=35000
+                break;
+            case 2:
+                film= "Misteri Malam"
+                harga=40000
+                break;
+            case 3: 
+                film="Pahlawan Nusantara"
+                harga=30000
+                break;
+            case 4:
+                film="Dunia fantasi"
+                harga=45000 
+        
+            default:console.error();
+                break;
+        }
+        switch (studio){
+            case 1:
+                studio="reguler"
+                biayatambahan=0
+                break;
+            case 2:
+                studio="premium"
+                biayatambahan=20000
+                break;
+            case 3: 
+            studio="VIP"
+            biayatambahan=40000
+            break;
+        
+        }
+        switch(metode){
+        case"e-wallet" :
+            admin=1000
+            break;
+        case "transfer":
+            admin = 2500
+            break;
+        case"kredit":
+            admin=5000
+            break;
+        default:
+            admin=0
+        }
+
+        if (member === "gold" && jumlahtiket>=5){
+            diskon=totalhargatiket-(0.1*totalhargatiket)   
+        }else{
+            diskon=0;
+        }
+        let totalhargatiket=harga*jumlahtiket
+        let biayalayanan= jumlahtiket*3000
+        let totaldiskon = totalhargatiket-diskon
+        if(totaldiskon>=300000){
+            diskontambahan = totaldiskon-25000
+        }else diskontambahan=0
+        let totalstrukakhir= totaldiskon+diskontambahan+biayalayanan
+
+        alert(`======STRUK======
+        Nama pelanggan ${nama}
+        Film ${film}
+        Studio ${studio}
+        Jumlah tiket ${jumlahtiket}
+        Member ${member}
+        Total harga ${totalhargatiket}
+        Diskon ${diskon}
+        Biaya admin ${admin}
+        TOTAL BAYAR ${totalstrukakhir}
+        `)
+        
+    </script>
+</body>
+</html>

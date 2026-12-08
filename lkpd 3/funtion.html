@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       //No. 1
+function jumlahUang () {
+
+    let beratJeruk = Number(prompt(`Masukkan berat jeruk yang Anda beli (Kg)`));
+    let harga = beratJeruk * 500 * 10;
+    let diskon = harga * 0.5;
+    let hargaAkhir = harga - diskon;
+
+    alert("==== Detail Pembelian ====" + "\n" +
+        "Harga sebelum diskon : Rp." + harga + "\n" +
+        "Mendapat diskon : -" + diskon + "\n" +
+        "Harga setelah diskon : Rp." + hargaAkhir
+    );
+
+} try {
+    jumlahUang ();
+} catch(err) {
+    alert ("Ada yang salah! " + err.name + " " + err.message);
+} finally {
+    alert ("Terimakasih sudah menggunakan layanan kami!");
+}
+
+
+// No.2
+function bilanganBulat () {
+    let bilangan = Number(prompt(`Masukkan bilangan`));
+
+    let satuan = bilangan % 10
+    let puluhan = Math.floor ((bilangan % 100) / 10);
+    let ratusan = Math.floor ((bilangan % 1000) / 100);
+
+    alert (`
+        Bilangan : ${bilangan}
+
+        Satuan : ${satuan}
+        Puluhan : ${puluhan}
+        Ratusan : ${ratusan}
+    `);
+
+} try {
+    bilanganBulat ();
+} catch(err) {
+    alert ("Ada yang salah! " + err.name + " " + err.message);
+} finally {
+    alert ("Terimakasih sudah menggunakan layanan kami!");
+}
+
+
+// No. 3
+function cuaca () {
+    let suhuFahrenheit = Number(prompt(`Masukkan suhu (Fahrenheit)`));
+    let suhuCelcius = Math.floor(((suhuFahrenheit - 32) * 5 / 9));
+    let suhu
+
+    if (suhuCelcius > 300) {
+        suhu = "Panas"
+    } else if (suhuCelcius > 0 && suhuCelcius < 250) {
+        suhu = "Dingin"
+    } else {
+        suhu = "Normal"
+    }
+
+    alert (`
+        Suhu ${suhuCelcius}° Celcius, dapat dikatakan ${suhu}
+    `);
+
+} try {
+    cuaca ();
+} catch(err) {
+    alert ("Ada yang salah! " + err.name + " " + err.message);
+} finally {
+    alert ("Terimakasih sudah menggunakan layanan kami!");
+}
+    </script>
+</body>
+</html>

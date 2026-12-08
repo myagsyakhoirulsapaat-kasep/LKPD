@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        function kelas(){
+
+let mtk = Number(prompt("Masukan nilai MTK: "));
+let indo = Number(prompt("Masukan nilai B.INDO: "));
+let inggris = Number(prompt("Masukan nilai B.INGGRIS: "));
+let dpk = Number(prompt("Masukan nilai DPK: "));
+let agama = Number(prompt("Masukan nilai AGAMA: "));
+let kehadiran = Number(prompt("Masukan presentase kehadiran: "));
+
+try {
+
+    if (isNaN(mtk) || isNaN(indo) || isNaN(inggris) ||
+        isNaN(dpk) || isNaN(agama) || isNaN(kehadiran)) {
+
+        throw new Error("Input harus berupa angka!");
+    }
+
+    let total = mtk + indo + inggris + dpk + agama;
+    let ratarata = total / 5;
+
+    if (total >= 475 && kehadiran == 100) {
+        alert(`Total Nilai: ${total}
+        \nRata-rata: ${ratarata}
+        \nKeterangan: LULUS`);
+    } else {
+        alert(`Total Nilai: ${total}\nRata-rata: ${ratarata}\nKeterangan: TIDAK LULUS`);
+    }
+
+} catch(err) {
+    alert("Ada yang salah! \n" + err.name + " " + err.message);
+} finally {
+    alert("Terimakasih telah mengikuti ujian");
+}
+
+}kelas();
+        
+// let juara = "";
+// let nilaiTertinggi = 0;
+
+// function inputSiswa() {
+//     let nama = prompt("Masukkan nama siswa:");
+
+//     let mtk = Number(prompt("Masukkan nilai MTK:"));
+//     let indo = Number(prompt("Masukkan nilai INDO:"));
+//     let ingg = Number(prompt("Masukkan nilai INGG:"));
+//     let dpk = Number(prompt("Masukkan nilai DPK:"));
+//     let agama = Number(prompt("Masukkan nilai Agama:"));
+
+//     let kehadiran = Number(prompt("Masukkan kehadiran (%):"));
+
+//     let total = mtk + indo + ingg + dpk + agama;
+//     let rataRata = total / 5;
+
+//     if (total >= 475 && kehadiran == 100) {
+
+//         if (total > nilaiTertinggi) {
+//             nilaiTertinggi = total;
+//             juara = nama;
+//         }
+
+//     }
+// }
+
+// // Perulangan untuk 15 siswa
+// for (let i = 1; i <= 3; i++) {
+//     alert(`Input data siswa ke-${i}`);
+//     inputSiswa();
+// }
+
+// // Menampilkan hasil
+// if (juara != "") {
+//     alert(
+//         `JUARA KELAS
+
+// Nama: ${juara}
+// Total Nilai: ${nilaiTertinggi}
+// Rata-rata: ${nilaiTertinggi / 5}`
+//     );
+// } else {
+//     alert("Tidak ada siswa yang memenuhi persyaratan juara kelas.");
+// }
+
+    </script>
+</body>
+</html>

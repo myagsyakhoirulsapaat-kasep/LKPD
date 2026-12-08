@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GASKEUN</title>
+</head>
+<body>
+    <script>
+// //lkpd no 2
+//         function waktu () {
+//             const inputJam = prompt('Masukkan jam');
+//             const inputMenit = prompt('Masukkan menit');
+//             const inputDetik = prompt('Masukkan detik');
+
+//             if (inputJam === null || inputMenit === null || inputDetik === null ||
+//                 inputJam.trim() === '' || inputMenit.trim() === '' || inputDetik.trim() === '') {
+//                 throw new Error('Input tidak boleh kosong');
+//             }
+
+//             const jam = Number(inputJam);
+//             const menit = Number(inputMenit);
+//             const detik = Number(inputDetik);
+
+//             if (!Number.isFinite(jam) || !Number.isFinite(menit) || !Number.isFinite(detik) ||
+//                 jam < 0 || menit < 0 || menit >= 60 || detik < 0 || detik >= 60) {
+//                 throw new Error('Input jam,Menit dan Detik nya wajib pake angka');
+//             }
+
+//             const totaldetik = (jam * 3600) + (menit * 60) + detik;
+//             const jamHasil = Math.floor(totaldetik / 3600);
+//             const menitHasil = Math.floor((totaldetik % 3600) / 60);
+//             const detikHasil = totaldetik % 60;
+
+//             alert(`${jamHasil} jam ${menitHasil} menit ${detikHasil} detik`);
+//         }
+//         try {
+//             waktu();
+//         } catch (error) {
+//             alert('Error: ' + error.message);
+//         } finally {
+//             alert('Program selesai');
+//         }
+
+
+//lkpd 3
+            function gas () {
+    let jumlahdetik = Number(prompt("Masukan total detik!!"))
+    let jam = Math.floor(jumlahdetik / 3600)
+    let sisadetikjam = jumlahdetik % 3600
+    let menit = Math.floor(sisadetikjam / 60) //30
+    let sisadetikmenit = sisadetikjam % 60 //40 //
+
+    alert(`
+    jam : ${jam} 
+    menit : ${menit} 
+    detik : ${sisadetikmenit} `)
+            }
+            try{
+                gas();
+            } catch(err) {
+                alert("Code error" + err.name + " " + err.message)
+            } finally {
+                alert("Makasih")
+            }
+    </script>
+</body>
+</html>
