@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="booklet 2"/>
+        <attribute name="authors" value="yagsya"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-22 02:02:36 PM"/>
+        <attribute name="created" value="eWFnc3lhO1lBR1NZQS1MQVBUT1A7MjAyNi0wOS0yMjswMTo0OToxMiBQTTsyOTA5"/>
+        <attribute name="edited" value="eWFnc3lhO1lBR1NZQS1MQVBUT1A7MjAyNi0wOS0yMjswMjowMjozNiBQTTsxOzMwMTM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="terdaftar, meminjam" type="Boolean" array="False" size=""/>
+            <output expression="&quot;apakah sudah terdaftar?&quot;" newline="True"/>
+            <input variable="terdaftar"/>
+            <output expression="&quot;sedang meminjam laptop ga bos?&quot;" newline="True"/>
+            <input variable="meminjam"/>
+            <if expression="terdaftar==true AND meminjam==false">
+                <then>
+                    <output expression="&quot;boleh meminjam laptop&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;tidak boleh meminjam&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
